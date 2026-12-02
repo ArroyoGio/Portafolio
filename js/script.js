@@ -6,10 +6,10 @@ const proyectos = [
     imagen: "img/trust-me.jpg", enlace: "https://github.com/tu-usuario/trust-me-its-delicious" },
   { titulo: "Bemanabo", descripcion: "Juego de rompecabezas.", etiqueta: "Puzzle",
     imagen: "img/bemanabo.jpg", enlace: "https://github.com/tu-usuario/bemanabo" },
-  { titulo: "Proyecto 4",
-    descripcion: "Descripción del videojuego.",
+  { titulo: "Banana Boom",
+    descripcion: "Juego 1vs1 local",
     etiqueta: "Acción",
-    imagen: "img/proyecto4.jpg",
+    imagen: "img/bananaBoom.jpg",
     enlace: "https://github.com/tu-usuario/proyecto4" },
 
   { titulo: "Proyecto 5",
