@@ -5,24 +5,24 @@ const proyectos = [
   { titulo: "Trust Me, It's Delicious!", descripcion: "Novela visual de citas y cocina.", etiqueta: "Visual Novel",
     imagen: "img/trust-me.jpg", enlace: "https://github.com/tu-usuario/trust-me-its-delicious" },
   { titulo: "Bemanabo", descripcion: "Juego de rompecabezas.", etiqueta: "Puzzle",
-    imagen: "img/bemanabo.jpg", enlace: "https://github.com/tu-usuario/bemanabo" },
+    imagen: "img/bemanabo.jpg", enlace: "https://github.com/NexusChaser/Lima-GameJam-2026.git" },
   { titulo: "Banana Boom",
     descripcion: "Juego 1vs1 local",
     etiqueta: "Acción",
     imagen: "img/bananaBoom.jpg",
-    enlace: "https://josue-mc04.itch.io/banana-boom" },
+    enlace: "https://github.com/josue-mc04/Banana_Boom-0.1.git" },
 
-  { titulo: "Proyecto 5",
-    descripcion: "Descripción del videojuego.",
-    etiqueta: "Aventura",
-    imagen: "img/proyecto5.jpg",
-    enlace: "https://github.com/tu-usuario/proyecto5" },
+  { titulo: "Simulador de Helicoptero",
+    descripcion: "Simulador de vuelo en helicóptero donde podrás explorar y experimentar la navegación aérea.",
+    etiqueta: "Simulación",
+    imagen: "img/Helicopter.jpg",
+    enlace: "https://github.com/victorcollazosisnull/SeriousGame-TF.git" },
 
-  { titulo: "Proyecto 6",
-    descripcion: "Descripción del videojuego.",
-    etiqueta: "Puzzle",
-    imagen: "img/proyecto6.jpg",
-    enlace: "https://github.com/tu-usuario/proyecto6" }
+  { titulo: "Treat or Trouble",
+    descripcion: "En este juego, te reencarnas en un niño que busca dulces por el vecindario.",
+    etiqueta: "Minijuegos",
+    imagen: "img/treatOrTrouble.jpg",
+    enlace: "https://github.com/JoseLeq77/GameJam_TrickOrTreat_2025.git" }
   ];
 const tecnologias = ["Unity", "C#", "Blender", "HTML", "CSS", "JavaScript", "Git y GitHub"];
 
