@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarluni · Desarrolladora de videojuegos</title>
+  <meta name="description" content="Portafolio de Sarluni, desarrolladora de videojuegos con Unity especializada en juegos 3D y 2.5D.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#sobre-mi">Saltar al contenido</a>
+
+  <!-- Paisaje de fondo (montañas y pinos) -->
+  <svg class="land" viewBox="0 0 1516 260" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2a1560"/><stop offset="1" stop-color="#170a35"/>
+      </linearGradient>
+      <path id="pine" d="M0 0L-9 26H-4L-13 50H-6L-17 78H-3V92H3V78H17L6 50H13L4 26H9Z"/>
+    </defs>
+    <path fill="#1d0f42" d="M0 96C50 72 88 54 128 54C195 56 255 90 340 102C500 118 700 98 900 110C1000 116 1070 102 1130 98C1210 90 1290 92 1350 100L1516 112V260H0Z"/>
+    <path fill="#170a35" d="M0 128C150 106 300 114 480 110C700 106 900 122 1100 112C1250 104 1400 116 1516 108V260H0Z"/>
+    <g fill="#13072d">
+      <use href="#pine" transform="translate(1452 22)"/>
+      <use href="#pine" transform="translate(1495 34) scale(.85)"/>
+      <use href="#pine" transform="translate(1410 48) scale(.7)"/>
+      <use href="#pine" transform="translate(1376 66) scale(.45)"/>
+      <use href="#pine" transform="translate(1356 72) scale(.32)"/>
+      <use href="#pine" transform="translate(1513 44) scale(.7)"/>
+      <use href="#pine" transform="translate(1474 40) scale(.5)"/>
+    </g>
+  </svg>
+
+  <header class="hero" id="inicio">
+    <div class="sky" id="sky" aria-hidden="true"></div>
+    <svg class="moon" viewBox="0 0 150 150" aria-hidden="true">
+      <defs>
+        <mask id="cut"><rect width="150" height="150" fill="#fff"/><circle cx="106" cy="60" r="58" fill="#000"/></mask>
+        <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+      </defs>
+      <circle cx="75" cy="76" r="73" fill="#b79cff" opacity=".55" mask="url(#cut)" filter="url(#glow)"/>
+      <circle cx="75" cy="76" r="73" fill="#f7f0ff" mask="url(#cut)"/>
+    </svg>
+    <svg class="clouds" viewBox="0 0 580 140" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2a9c"/><stop offset="1" stop-color="#2b1565"/></linearGradient>
+      </defs>
+      <path fill="url(#cl)" stroke="#7a56d6" stroke-opacity=".6" stroke-width="1.5" d="M0 140V122C8 104 34 94 62 100C70 80 104 72 128 86C142 70 176 70 192 90C214 82 240 92 244 108C262 110 270 124 266 140Z"/>
+      <path fill="url(#cl)" stroke="#8a66e4" stroke-opacity=".6" stroke-width="1.5" d="M352 140V118C356 98 380 88 400 94C408 60 446 40 480 52C500 24 548 26 566 58C572 62 578 66 580 70V140Z"/>
+    </svg>
+    <span class="hero-line" aria-hidden="true"></span>
+
+    <div class="wrap">
+      <h1 class="logo">Sarluni</h1>
+      <nav id="nav" class="nav" aria-label="Principal">
+        <a href="#inicio" class="active" aria-current="page">
+          <svg viewBox="0 0 24 24"><path d="M3.5 11.2L12 3.5l8.5 7.7V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+        <a href="#proyectos">
+          <svg viewBox="0 0 24 24"><path d="M7.5 6.5h9a4.5 4.5 0 0 1 4.4 3.6l.9 4.8a2.9 2.9 0 0 1-5 2.1L15 15.5H9l-1.8 1.5a2.9 2.9 0 0 1-5-2.1l.9-4.8a4.5 4.5 0 0 1 4.4-3.6zM8 9.5v3M6.5 11h3M16 10.5h.01M18 12.5h.01"/></svg>Proyectos</a>
+        <a href="#sobre-mi">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg>Sobre mí</a>
+        <a href="#contacto">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" id="sobre-mi">
+      <h2>Hola, soy Sarluni
+        <svg class="crescent" viewBox="0 0 32 32" aria-hidden="true"><path d="M21 3.5A13 13 0 1 0 28.5 22 10.5 10.5 0 0 1 21 3.5z"/></svg></h2>
+      <p>Desarrolladora de videojuegos que trabaja con Unity, con interés en juegos 3D y 2.5D.</p>
+      <p>Disfruto diseñar mecánicas de juego, experimentar con ideas y encontrar formas creativas de hacer que los juegos sean divertidos y significativos. Me interesan especialmente los juegos de acción, ritmo y estrategia.</p>
+      <p>También disfruto del lado artístico del desarrollo: diseño visual, animación y modelado 3D.</p>
+    </section>
+
+    <section id="proyectos" aria-labelledby="t-proyectos">
+      <h2 class="section-title" id="t-proyectos">Mis proyectos</h2>
+      <div class="cards" id="cards"></div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="footer-inner">
+      <div class="social">
+        <h2>Encuéntrame en</h2>
+        <div class="icons">
+          <a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+          <a href="https://instagram.com/" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="stroke"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://youtube.com/" aria-label="YouTube" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        </div>
+      </div>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="tagline">
+        <svg class="pad" viewBox="0 0 56 42" aria-hidden="true"><path d="M14 3h28c7 0 10.5 5 12 14l1.5 12c.8 6-3.5 10-8 8.5-3-1-4.5-3.5-6.5-6.5H15c-2 3-3.5 5.5-6.5 6.5-4.5 1.5-8.8-2.5-8-8.5L2 17C3.5 8 7 3 14 3z" transform="translate(0 0)"/><path d="M15 12v9M10.5 16.5h9"/><circle cx="38" cy="14" r="1.3"/><circle cx="44" cy="19" r="1.3"/></svg>
+        <p>Creando y experimentando<br>con videojuegos en Unity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+PORTAFOLIO SARLUNI
+
+Para verlo: abre index.html en tu navegador.
+Mantén juntas las carpetas css, js e img.
+
+Antes de publicar en GitHub Pages, reemplaza los enlaces provisionales de GitHub y redes sociales por tus enlaces reales.
