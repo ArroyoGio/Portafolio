@@ -1,9 +1,9 @@
 // ===== Datos editables =====
 const proyectos = [
   { titulo: "Mecha Controln't", descripcion: "Juego de combate y acción.", etiqueta: "Fighting",
-    imagen: "img/mecha-controlnt.jpg", enlace: "https://github.com/tu-usuario/mecha-controlnt" },
+    imagen: "img/mecha-controlnt.jpg", enlace: "https://anthonycrimson.itch.io/mecha-controlnt" },
   { titulo: "Trust Me, It's Delicious!", descripcion: "Novela visual de citas y cocina.", etiqueta: "Visual Novel",
-    imagen: "img/trust-me.jpg", enlace: "https://github.com/tu-usuario/trust-me-its-delicious" },
+    imagen: "img/trust-me.jpg", enlace: "https://vectorframesteam.itch.io/trust-me-its-delicious" },
   { titulo: "Bemanabo", descripcion: "Juego de rompecabezas.", etiqueta: "Puzzle",
     imagen: "img/bemanabo.jpg", enlace: "https://github.com/NexusChaser/Lima-GameJam-2026.git" },
   { titulo: "Banana Boom",
