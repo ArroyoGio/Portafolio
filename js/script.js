@@ -10,7 +10,7 @@ const proyectos = [
     descripcion: "Juego 1vs1 local",
     etiqueta: "Acción",
     imagen: "img/bananaBoom.jpg",
-    enlace: "https://github.com/tu-usuario/proyecto4" },
+    enlace: "https://josue-mc04.itch.io/banana-boom" },
 
   { titulo: "Proyecto 5",
     descripcion: "Descripción del videojuego.",
