@@ -12,8 +12,15 @@ const proyectos = [
     titulo: "Mecha Controln't",
     descripcion: "Juego de combate y acción.",
     etiqueta: "Fighting",
-    imagen: "img/mecha-controlInt.jpg",
+    imagen: "img/mecha-controlnt.jpg",
     enlace: "https://anthonycrimson.itch.io/mecha-controlnt"
+  },
+  {
+    titulo: "Crisis VR",
+    descripcion: "Simulador VR para Meta Quest 3 que recrea situaciones de crisis y registra decisiones relacionadas con la autorregulación, adaptabilidad y trabajo en equipo.",
+    etiqueta: "VR / Simulación",
+    imagen: "img/crisisVR.jpg",
+    enlace: "https://github.com/ArroyoGio/CrisisVR"
   },
   {
     titulo: "Trust Me, It's Delicious!",
@@ -26,8 +33,8 @@ const proyectos = [
     titulo: "Bemanabo",
     descripcion: "Juego de rompecabezas.",
     etiqueta: "Puzzle",
-    imagen: "img/bermanabo.jpg",
-    enlace: "https://github.com/NexusChaser/Lima-GameJam-2026.git"
+    imagen: "img/bemanabo.jpg",
+    enlace: "https://vectorframesteam.itch.io/bemanabo"
   },
   {
     titulo: "Banana Boom",
@@ -48,7 +55,7 @@ const proyectos = [
     descripcion: "Te reencarnas en un niño que busca dulces por el vecindario.",
     etiqueta: "Minijuegos",
     imagen: "img/treatOrTrouble.jpg",
-    enlace: "https://github.com/JoseLeq77/GameJam_TrickOrTreat_2025.git"
+    enlace: "https://josue-mc04.itch.io/treat-or-trouble"
   }
 ];
 
