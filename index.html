@@ -1,106 +1,427 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sarluni · Desarrolladora de videojuegos</title>
-  <meta name="description" content="Portafolio de Sarluni, desarrolladora de videojuegos con Unity especializada en juegos 3D y 2.5D.">
+  <meta name="theme-color" content="#171022">
+  <meta name="description" content="Portafolio de Sarluni: desarrollo de videojuegos, simuladores y experiencias interactivas con Unity y C#.">
+  <title>Sarluni | Desarrollo de videojuegos</title>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#sobre-mi">Saltar al contenido</a>
 
-  <!-- Paisaje de fondo (montañas y pinos) -->
-  <svg class="land" viewBox="0 0 1516 260" preserveAspectRatio="none" aria-hidden="true">
-    <defs>
-      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#2a1560"/><stop offset="1" stop-color="#170a35"/>
-      </linearGradient>
-      <path id="pine" d="M0 0L-9 26H-4L-13 50H-6L-17 78H-3V92H3V78H17L6 50H13L4 26H9Z"/>
-    </defs>
-    <path fill="#1d0f42" d="M0 96C50 72 88 54 128 54C195 56 255 90 340 102C500 118 700 98 900 110C1000 116 1070 102 1130 98C1210 90 1290 92 1350 100L1516 112V260H0Z"/>
-    <path fill="#170a35" d="M0 128C150 106 300 114 480 110C700 106 900 122 1100 112C1250 104 1400 116 1516 108V260H0Z"/>
-    <g fill="#13072d">
-      <use href="#pine" transform="translate(1452 22)"/>
-      <use href="#pine" transform="translate(1495 34) scale(.85)"/>
-      <use href="#pine" transform="translate(1410 48) scale(.7)"/>
-      <use href="#pine" transform="translate(1376 66) scale(.45)"/>
-      <use href="#pine" transform="translate(1356 72) scale(.32)"/>
-      <use href="#pine" transform="translate(1513 44) scale(.7)"/>
-      <use href="#pine" transform="translate(1474 40) scale(.5)"/>
-    </g>
-  </svg>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <header class="hero" id="inicio">
-    <div class="sky" id="sky" aria-hidden="true"></div>
-    <svg class="moon" viewBox="0 0 150 150" aria-hidden="true">
-      <defs>
-        <mask id="cut"><rect width="150" height="150" fill="#fff"/><circle cx="106" cy="60" r="58" fill="#000"/></mask>
-        <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
-      </defs>
-      <circle cx="75" cy="76" r="73" fill="#b79cff" opacity=".55" mask="url(#cut)" filter="url(#glow)"/>
-      <circle cx="75" cy="76" r="73" fill="#f7f0ff" mask="url(#cut)"/>
-    </svg>
-    <svg class="clouds" viewBox="0 0 580 140" preserveAspectRatio="none" aria-hidden="true">
-      <defs>
-        <linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2a9c"/><stop offset="1" stop-color="#2b1565"/></linearGradient>
-      </defs>
-      <path fill="url(#cl)" stroke="#7a56d6" stroke-opacity=".6" stroke-width="1.5" d="M0 140V122C8 104 34 94 62 100C70 80 104 72 128 86C142 70 176 70 192 90C214 82 240 92 244 108C262 110 270 124 266 140Z"/>
-      <path fill="url(#cl)" stroke="#8a66e4" stroke-opacity=".6" stroke-width="1.5" d="M352 140V118C356 98 380 88 400 94C408 60 446 40 480 52C500 24 548 26 566 58C572 62 578 66 580 70V140Z"/>
-    </svg>
-    <span class="hero-line" aria-hidden="true"></span>
+  <!-- NAVEGACIÓN -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">sarluni<span>.</span></a>
 
-    <div class="wrap">
-      <h1 class="logo">Sarluni</h1>
-      <nav id="nav" class="nav" aria-label="Principal">
-        <a href="#inicio" class="active" aria-current="page">
-          <svg viewBox="0 0 24 24"><path d="M3.5 11.2L12 3.5l8.5 7.7V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/></svg>Inicio</a>
-        <a href="#proyectos">
-          <svg viewBox="0 0 24 24"><path d="M7.5 6.5h9a4.5 4.5 0 0 1 4.4 3.6l.9 4.8a2.9 2.9 0 0 1-5 2.1L15 15.5H9l-1.8 1.5a2.9 2.9 0 0 1-5-2.1l.9-4.8a4.5 4.5 0 0 1 4.4-3.6zM8 9.5v3M6.5 11h3M16 10.5h.01M18 12.5h.01"/></svg>Proyectos</a>
-        <a href="#sobre-mi">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg>Sobre mí</a>
-        <a href="#contacto">
-          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Contacto</a>
+      <button class="menu-toggle" id="menuBtn"
+        aria-expanded="false" aria-controls="nav" type="button">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="active">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#areas">Áreas</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#proceso">Mi proceso</a>
+        <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section class="intro" id="sobre-mi">
-      <h2>Hola, soy Sarluni
-        <svg class="crescent" viewBox="0 0 32 32" aria-hidden="true"><path d="M21 3.5A13 13 0 1 0 28.5 22 10.5 10.5 0 0 1 21 3.5z"/></svg></h2>
-      <p>Desarrolladora de videojuegos que trabaja con Unity, con interés en juegos 3D y 2.5D.</p>
-      <p>Disfruto diseñar mecánicas de juego, experimentar con ideas y encontrar formas creativas de hacer que los juegos sean divertidos y significativos. Me interesan especialmente los juegos de acción, ritmo y estrategia.</p>
-      <p>También disfruto del lado artístico del desarrollo: diseño visual, animación y modelado 3D.</p>
+  <main id="contenido">
+
+    <!-- INICIO -->
+    <section class="hero section-anchor" id="inicio">
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <p class="eyebrow">PORTAFOLIO DE DESARROLLO</p>
+
+          <h1>
+            Hola, soy<br>
+            <span>Sarluni.</span><br>
+            Creo experiencias<br>
+            interactivas.
+          </h1>
+
+          <p class="hero-lead">
+            Desarrolladora de videojuegos y proyectos interactivos.
+            Trabajo con Unity y C#, creando mecánicas, sistemas
+            y experiencias que invitan a explorar y jugar.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">
+              Explorar proyectos ↘
+            </a>
+            <a class="text-link" href="https://github.com/ArroyoGio"
+               target="_blank" rel="noopener">
+              Ver GitHub ↗
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Unity · C#</span>
+            <span>Videojuegos / Simulación / VR</span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-frame">
+            <div class="art-topline">
+              <span>CREATIVE DEVELOPER</span>
+              <span>01 / 08</span>
+            </div>
+
+            <div class="art-mark">S<span>.</span></div>
+
+            <div class="art-bottomline">
+              <span>IDEAS → SISTEMAS → EXPERIENCIAS</span>
+              <span>2026</span>
+            </div>
+          </div>
+
+          <span class="art-orbit orbit-one"></span>
+          <span class="art-orbit orbit-two"></span>
+          <span class="art-note">Diseñar · Programar · Probar</span>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom container">
+        <span>PORTAFOLIO PERSONAL</span>
+        <span>DESPLÁZATE PARA CONOCER MI TRABAJO ↓</span>
+      </div>
     </section>
 
-    <section id="proyectos" aria-labelledby="t-proyectos">
-      <h2 class="section-title" id="t-proyectos">Mis proyectos</h2>
-      <div class="cards" id="cards"></div>
-    </section>
-  </main>
+    <!-- SOBRE MÍ -->
+    <section class="section section-anchor" id="sobre-mi">
+      <div class="container about-grid">
 
-  <footer id="contacto" class="footer">
-    <div class="footer-inner">
-      <div class="social">
-        <h2>Encuéntrame en</h2>
-        <div class="icons">
-          <a href="https://github.com/ArroyoGio" aria-label="GitHub" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
-          <a href="https://instagram.com/" aria-label="Instagram" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" class="stroke"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
-          <a href="https://www.youtube.com/@Charlista666" aria-label="YouTube" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        <div>
+          <p class="eyebrow">01 — SOBRE MÍ</p>
+          <h2 class="section-heading">
+            Curiosidad por crear.<br>
+            <span>Motivación por construir.</span>
+          </h2>
+        </div>
+
+        <div class="about-copy">
+          <p class="lead">
+            Soy Sarluni, desarrolladora interesada en la creación
+            de videojuegos, simuladores y experiencias interactivas.
+          </p>
+
+          <p>
+            Trabajo principalmente con Unity y C#. Disfruto convertir
+            ideas en sistemas funcionales: desde las mecánicas de juego
+            y la interacción hasta las interfaces, la integración
+            de recursos y la depuración.
+          </p>
+
+          <p>
+            También me interesa el aspecto visual de los proyectos
+            y aprender nuevas herramientas para ampliar lo que puedo construir.
+          </p>
+
+          <div class="about-facts">
+            <div>
+              <strong>Unity</strong>
+              <span>Motor principal</span>
+            </div>
+            <div>
+              <strong>C#</strong>
+              <span>Programación</span>
+            </div>
+            <div>
+              <strong>Git</strong>
+              <span>Control de versiones</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ÁREAS -->
+    <section class="section section-alt section-anchor" id="areas">
+      <div class="container">
+
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">02 — ÁREAS DE INTERÉS</p>
+            <h2 class="section-heading">
+              Lo que me gusta <span>desarrollar.</span>
+            </h2>
+          </div>
+
+          <p class="section-note">
+            Distintos retos, una misma motivación:
+            crear experiencias interactivas.
+          </p>
+        </div>
+
+        <div class="area-grid">
+
+          <article class="area-card">
+            <span class="area-number">01</span>
+            <div class="area-icon">✳</div>
+            <h3>Videojuegos</h3>
+            <p>Mecánicas, movimiento, combate, interfaces y sistemas de juego.</p>
+          </article>
+
+          <article class="area-card">
+            <span class="area-number">02</span>
+            <div class="area-icon">⌁</div>
+            <h3>Simulación</h3>
+            <p>Experiencias interactivas que representan situaciones y permiten experimentar.</p>
+          </article>
+
+          <article class="area-card">
+            <span class="area-number">03</span>
+            <div class="area-icon">◉</div>
+            <h3>Realidad virtual</h3>
+            <p>Exploración de entornos inmersivos e interacción mediante tecnologías XR.</p>
+          </article>
+
+          <article class="area-card">
+            <span class="area-number">04</span>
+            <div class="area-icon">⌘</div>
+            <h3>Programación</h3>
+            <p>Construcción de sistemas, integración de componentes y resolución de errores.</p>
+          </article>
+
         </div>
       </div>
-      <span class="divider" aria-hidden="true"></span>
-      <div class="tagline">
-        <svg class="pad" viewBox="0 0 56 42" aria-hidden="true"><path d="M14 3h28c7 0 10.5 5 12 14l1.5 12c.8 6-3.5 10-8 8.5-3-1-4.5-3.5-6.5-6.5H15c-2 3-3.5 5.5-6.5 6.5-4.5 1.5-8.8-2.5-8-8.5L2 17C3.5 8 7 3 14 3z" transform="translate(0 0)"/><path d="M15 12v9M10.5 16.5h9"/><circle cx="38" cy="14" r="1.3"/><circle cx="44" cy="19" r="1.3"/></svg>
-        <p>Creando y experimentando<br>con videojuegos en Unity.</p>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section class="section section-anchor" id="tecnologias">
+      <div class="container">
+
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">03 — HERRAMIENTAS</p>
+            <h2 class="section-heading">
+              Tecnologías con las <span>que trabajo.</span>
+            </h2>
+          </div>
+
+          <p class="section-note">
+            Herramientas utilizadas en mis proyectos y en mi proceso de aprendizaje.
+          </p>
+        </div>
+
+        <div class="tech-layout">
+
+          <div class="tech-group">
+            <h3>Desarrollo</h3>
+            <div class="tech-list">
+              <span>Unity</span>
+              <span>C#</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <h3>Herramientas</h3>
+            <div class="tech-list">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Blender</span>
+              <span>Unity Version Control</span>
+            </div>
+          </div>
+
+          <div class="tech-group">
+            <h3>Áreas técnicas</h3>
+            <div class="tech-list">
+              <span>XR / OpenXR</span>
+              <span>Netcode</span>
+              <span>UI</span>
+              <span>Testing y debugging</span>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="small-note">
+          Herramientas y áreas con las que he trabajado o experimentado.
+        </p>
       </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section section-alt section-anchor" id="proyectos">
+      <div class="container">
+
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">04 — SELECCIÓN DE TRABAJOS</p>
+            <h2 class="section-heading">
+              Proyectos <span>en los que participé.</span>
+            </h2>
+          </div>
+
+          <p class="section-note">
+            Una selección de videojuegos y experiencias interactivas.
+            En cada enlace puedes conocer más sobre el proyecto.
+          </p>
+        </div>
+
+        <div class="project-grid" id="cards"></div>
+
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="section section-anchor" id="proceso">
+      <div class="container">
+
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">05 — MI PROCESO</p>
+            <h2 class="section-heading">
+              De la idea a <span>la experiencia.</span>
+            </h2>
+          </div>
+
+          <p class="section-note">
+            Me gusta avanzar por etapas, probar las decisiones
+            y ajustar lo necesario durante el desarrollo.
+          </p>
+        </div>
+
+        <div class="process-list">
+
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Entender el objetivo</h3>
+              <p>Identificar qué se quiere construir, para quién y cuáles son sus funciones principales.</p>
+            </div>
+          </article>
+
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Planificar y prototipar</h3>
+              <p>Dividir el trabajo en partes manejables y probar primero las ideas esenciales.</p>
+            </div>
+          </article>
+
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Desarrollar e integrar</h3>
+              <p>Programar los sistemas, conectar los recursos y trabajar con el equipo cuando corresponde.</p>
+            </div>
+          </article>
+
+          <article>
+            <span>04</span>
+            <div>
+              <h3>Probar y mejorar</h3>
+              <p>Detectar errores, comprobar el comportamiento y realizar ajustes.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section section-alt section-anchor" id="experiencia">
+      <div class="container experience-grid">
+
+        <div>
+          <p class="eyebrow">06 — EXPERIENCIA Y APRENDIZAJE</p>
+          <h2 class="section-heading">
+            Aprender <span>haciendo.</span>
+          </h2>
+        </div>
+
+        <div class="experience-copy">
+          <p class="lead">
+            Mi experiencia se ha construido desarrollando proyectos
+            personales, académicos y colaborativos.
+          </p>
+
+          <p>
+            En ellos he podido practicar programación con Unity,
+            integración de recursos, creación de interfaces,
+            control de versiones, pruebas y resolución de problemas.
+          </p>
+
+          <p>
+            Me interesa seguir creciendo como desarrolladora,
+            asumir nuevos retos y colaborar en equipos donde
+            pueda aportar y aprender.
+          </p>
+
+          <a class="text-link" href="https://github.com/ArroyoGio"
+             target="_blank" rel="noopener">
+            Conocer mis repositorios en GitHub ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section section-anchor" id="contacto">
+      <div class="container contact-inner">
+
+        <p class="eyebrow">07 — CONTACTO</p>
+
+        <h2>
+          ¿Tienes un proyecto<br>
+          en mente<span>?</span>
+        </h2>
+
+        <p>
+          Me interesa conectar con personas y equipos que estén
+          creando videojuegos, simuladores o experiencias interactivas.
+        </p>
+
+        <div class="contact-actions">
+          <a class="button button-light"
+             href="https://github.com/ArroyoGio"
+             target="_blank" rel="noopener">
+            Visitar mi GitHub ↗
+          </a>
+
+          <a class="contact-link"
+             href="https://www.youtube.com/@Charlista666"
+             target="_blank" rel="noopener">
+            YouTube ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio">sarluni<span>.</span></a>
+      <p>Videojuegos · Simulación · Experiencias interactivas</p>
+      <span>© <span id="year"></span> Sarluni</span>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
 </body>
 </html>
